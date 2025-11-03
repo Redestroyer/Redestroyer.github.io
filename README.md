@@ -8,7 +8,7 @@ Currently, I live in Northwestern Brasil, study at [I.F.A.L.](https://www2.ifal.
 I already have much experience from studying in [SuperGeeks](https://supergeeks.com.br/), cunning to build software, be it console, window, library, game or webpage.
 
 ## Contacts
-E-mail: daviderickd7@hotmail.com
+E-mail: daviderickd7@hotmail.com  
 Linkedin: Derick Davi Veríssimo Marinho
 
 ## What have I accomplished?
